@@ -1,4 +1,6 @@
 # Dispersion-Compensation
+# SHIYAM KUMAR S
+# 212223060260
 # Dispersion Compensation
 
 ## Objective
@@ -69,10 +71,13 @@ The main physical components of this layout are:
 ---
 
 ## Further Simulation and Analysis
-- Set the DCF length to 0 and run the simulation again.  
-- Record similar measurements for comparison.  
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 131205" src="https://github.com/user-attachments/assets/72322cc7-dfd9-4fcb-aab9-1875621ab83e" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 083215" src="https://github.com/user-attachments/assets/2cacb970-1736-4e6e-83fd-720b0278b605" />
 
----
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1dba406f-8515-43d4-8755-9971e83c328c" />
+<img width="1530" height="1249" alt="image" src="https://github.com/user-attachments/assets/d0609c30-ada0-41ca-b584-4f0a3d8830bd" />
+
+
 
 ## Conclusions
 Discuss the effectiveness of dispersion-compensating fiber and the ability of the calculations to engineer a viable system.
